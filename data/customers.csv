@@ -1,0 +1,1001 @@
+customer_id,signup_date,country,state,age_group,acquisition_channel
+C00001,2024-09-09,Australia,VIC,25-34,TikTok
+C00002,2025-11-10,Germany,Hesse,18-24,Organic Search
+C00003,2023-03-05,UK,Scotland,45-54,Instagram
+C00004,2023-06-14,USA,Other,18-24,TikTok
+C00005,2023-01-27,Australia,WA,25-34,TikTok
+C00006,2026-08-27,Australia,QLD,35-44,Direct
+C00007,2025-10-08,Australia,QLD,25-34,Email
+C00008,2023-10-12,Canada,Alberta,35-44,Instagram
+C00009,2023-10-08,USA,Texas,18-24,TikTok
+C00010,2025-04-17,UK,England,25-34,Instagram
+C00011,2025-04-10,Australia,VIC,18-24,Google
+C00012,2026-04-02,Germany,Other,18-24,Instagram
+C00013,2025-07-06,Canada,Other,45-54,Google
+C00014,2023-08-12,Australia,VIC,18-24,Google
+C00015,2025-02-22,Australia,QLD,25-34,TikTok
+C00016,2026-03-15,Australia,SA,25-34,Google
+C00017,2025-08-22,Australia,VIC,25-34,Organic Search
+C00018,2025-08-07,USA,New York,45-54,Google
+C00019,2025-11-19,USA,Other,18-24,Instagram
+C00020,2023-02-14,Australia,VIC,35-44,Organic Search
+C00021,2024-04-15,USA,Other,55+,Instagram
+C00022,2023-02-03,Australia,NSW,25-34,Google
+C00023,2024-10-14,Australia,SA,45-54,TikTok
+C00024,2025-04-09,Australia,ACT,18-24,Google
+C00025,2023-08-09,USA,Other,25-34,Instagram
+C00026,2024-06-17,UK,England,25-34,Google
+C00027,2024-11-22,Australia,WA,35-44,Email
+C00028,2025-07-20,USA,Other,55+,TikTok
+C00029,2025-04-20,USA,Texas,25-34,TikTok
+C00030,2025-10-07,Australia,WA,35-44,TikTok
+C00031,2024-08-04,USA,California,18-24,Instagram
+C00032,2026-02-13,Australia,QLD,25-34,Google
+C00033,2023-08-27,Australia,VIC,25-34,Organic Search
+C00034,2026-09-20,Germany,North Rhine-Westphalia,55+,Instagram
+C00035,2024-03-16,Germany,North Rhine-Westphalia,35-44,Instagram
+C00036,2023-05-28,Canada,British Columbia,25-34,Instagram
+C00037,2025-10-29,Australia,NSW,18-24,Google
+C00038,2026-08-04,Australia,QLD,18-24,Referral
+C00039,2024-01-23,UK,England,18-24,Instagram
+C00040,2025-12-09,USA,Texas,25-34,Google
+C00041,2025-07-04,Australia,NSW,45-54,Instagram
+C00042,2024-09-29,USA,Other,25-34,Referral
+C00043,2023-10-05,Australia,NSW,25-34,Instagram
+C00044,2025-09-15,Germany,Berlin,18-24,Google
+C00045,2026-08-16,Australia,SA,45-54,Organic Search
+C00046,2024-08-11,UK,England,35-44,Organic Search
+C00047,2024-10-10,Australia,VIC,18-24,Google
+C00048,2024-09-09,USA,California,35-44,Google
+C00049,2023-05-15,USA,Other,25-34,Google
+C00050,2024-08-02,Australia,VIC,18-24,Instagram
+C00051,2026-03-16,Germany,Other,25-34,Instagram
+C00052,2024-05-04,UK,England,25-34,Google
+C00053,2024-04-22,Germany,Other,18-24,Instagram
+C00054,2026-03-28,Canada,Alberta,55+,Instagram
+C00055,2024-01-19,USA,Other,45-54,TikTok
+C00056,2023-06-12,Germany,Bavaria,35-44,Referral
+C00057,2024-03-16,Australia,QLD,25-34,TikTok
+C00058,2026-04-27,Australia,NSW,25-34,Instagram
+C00059,2024-02-19,Australia,NSW,35-44,Instagram
+C00060,2026-09-24,Australia,QLD,25-34,Referral
+C00061,2026-04-19,Australia,SA,18-24,Instagram
+C00062,2023-10-15,Australia,ACT,25-34,Instagram
+C00063,2023-07-06,Canada,Alberta,35-44,TikTok
+C00064,2026-03-07,Australia,NSW,25-34,TikTok
+C00065,2023-05-10,Australia,NSW,18-24,TikTok
+C00066,2023-07-13,USA,Other,35-44,Instagram
+C00067,2023-11-12,Australia,VIC,18-24,Instagram
+C00068,2023-05-24,Canada,Ontario,25-34,Referral
+C00069,2023-01-16,Australia,NSW,18-24,Instagram
+C00070,2026-08-18,Germany,Bavaria,25-34,TikTok
+C00071,2024-02-27,UK,England,35-44,Organic Search
+C00072,2023-09-02,Australia,VIC,25-34,TikTok
+C00073,2025-07-15,Australia,VIC,18-24,Google
+C00074,2026-02-04,Canada,Ontario,45-54,Instagram
+C00075,2026-01-16,UK,Northern Ireland,45-54,TikTok
+C00076,2023-05-09,UK,England,45-54,Direct
+C00077,2025-06-25,UK,England,18-24,Email
+C00078,2025-06-05,Australia,QLD,25-34,Instagram
+C00079,2023-12-07,Australia,VIC,55+,Instagram
+C00080,2023-01-04,Australia,TAS,35-44,Email
+C00081,2026-09-12,Canada,Alberta,18-24,Organic Search
+C00082,2023-11-02,USA,California,18-24,Direct
+C00083,2025-06-26,Australia,NSW,25-34,Instagram
+C00084,2024-08-29,Australia,SA,45-54,TikTok
+C00085,2026-06-02,Australia,TAS,25-34,Organic Search
+C00086,2025-09-18,Australia,NSW,25-34,TikTok
+C00087,2023-11-17,UK,England,18-24,Google
+C00088,2024-07-12,USA,California,35-44,Instagram
+C00089,2026-04-19,Canada,Other,45-54,TikTok
+C00090,2024-09-09,USA,Texas,25-34,Instagram
+C00091,2024-12-11,Australia,TAS,35-44,Google
+C00092,2026-02-05,UK,England,55+,Referral
+C00093,2024-06-14,UK,England,18-24,Google
+C00094,2024-02-14,USA,New York,25-34,Direct
+C00095,2026-08-12,UK,England,25-34,Instagram
+C00096,2025-03-28,USA,California,35-44,TikTok
+C00097,2026-04-09,USA,Texas,25-34,Referral
+C00098,2026-09-16,USA,California,35-44,Instagram
+C00099,2024-05-07,Australia,WA,35-44,Instagram
+C00100,2026-05-03,Australia,NSW,25-34,Google
+C00101,2023-01-12,Australia,VIC,45-54,Instagram
+C00102,2023-07-14,USA,Other,25-34,Organic Search
+C00103,2024-05-04,Australia,SA,18-24,Email
+C00104,2025-03-05,USA,Other,35-44,Google
+C00105,2025-05-30,Germany,Other,35-44,Instagram
+C00106,2023-07-01,Australia,VIC,25-34,Google
+C00107,2025-08-19,USA,Florida,45-54,Organic Search
+C00108,2024-10-17,UK,England,45-54,Instagram
+C00109,2026-09-01,Australia,QLD,25-34,TikTok
+C00110,2024-11-24,Australia,VIC,55+,TikTok
+C00111,2023-01-30,Australia,WA,18-24,TikTok
+C00112,2026-01-24,Australia,VIC,18-24,Instagram
+C00113,2025-02-16,Germany,Bavaria,18-24,Organic Search
+C00114,2024-03-19,Canada,Quebec,45-54,Instagram
+C00115,2023-10-25,USA,New York,35-44,Instagram
+C00116,2025-03-18,Canada,Quebec,18-24,Direct
+C00117,2025-04-24,Canada,Ontario,25-34,Organic Search
+C00118,2025-10-12,Australia,SA,35-44,Instagram
+C00119,2024-07-07,Canada,Ontario,18-24,Instagram
+C00120,2023-10-30,USA,California,45-54,Instagram
+C00121,2024-02-25,Canada,Other,35-44,Instagram
+C00122,2026-06-23,Canada,Other,25-34,Instagram
+C00123,2026-06-14,Australia,WA,55+,Instagram
+C00124,2023-07-04,Australia,WA,25-34,Google
+C00125,2024-04-12,Australia,QLD,55+,Organic Search
+C00126,2025-01-23,USA,New York,35-44,TikTok
+C00127,2023-12-29,Canada,Ontario,35-44,TikTok
+C00128,2026-07-30,Canada,Quebec,18-24,Instagram
+C00129,2023-12-02,Australia,NSW,45-54,Referral
+C00130,2023-06-11,USA,Texas,25-34,Direct
+C00131,2026-03-29,USA,Other,18-24,Organic Search
+C00132,2026-09-07,Australia,NSW,18-24,Direct
+C00133,2023-01-12,Australia,VIC,25-34,Email
+C00134,2026-01-01,Australia,VIC,25-34,Google
+C00135,2024-08-10,Germany,Other,35-44,Instagram
+C00136,2023-07-20,Australia,VIC,45-54,TikTok
+C00137,2024-06-05,USA,Other,18-24,Organic Search
+C00138,2024-05-19,UK,England,35-44,Organic Search
+C00139,2025-02-26,Australia,NSW,18-24,Google
+C00140,2025-11-28,Germany,Berlin,45-54,Instagram
+C00141,2023-03-01,Germany,Other,35-44,Google
+C00142,2024-07-31,Australia,NSW,25-34,Email
+C00143,2023-11-17,USA,Other,35-44,TikTok
+C00144,2025-07-11,Australia,NSW,25-34,Google
+C00145,2024-07-22,Australia,NSW,25-34,Instagram
+C00146,2026-01-06,Australia,SA,45-54,Google
+C00147,2026-05-02,USA,Other,25-34,Direct
+C00148,2026-08-01,USA,Illinois,25-34,TikTok
+C00149,2024-06-10,Australia,WA,25-34,Organic Search
+C00150,2024-06-07,Australia,WA,45-54,Google
+C00151,2024-09-04,Germany,Other,25-34,TikTok
+C00152,2026-03-25,Australia,WA,18-24,Instagram
+C00153,2026-09-25,Australia,QLD,35-44,Organic Search
+C00154,2023-05-05,USA,Other,45-54,Google
+C00155,2025-05-20,Germany,Berlin,18-24,Google
+C00156,2023-10-07,Australia,QLD,18-24,TikTok
+C00157,2025-07-05,UK,England,18-24,Email
+C00158,2024-09-13,UK,Scotland,25-34,Instagram
+C00159,2025-04-25,Australia,SA,25-34,Direct
+C00160,2024-11-04,UK,England,35-44,Instagram
+C00161,2026-02-25,Australia,WA,35-44,Google
+C00162,2023-11-10,USA,California,35-44,Instagram
+C00163,2023-11-28,USA,Texas,25-34,Google
+C00164,2026-03-19,USA,Other,45-54,Google
+C00165,2023-02-05,Australia,VIC,25-34,Instagram
+C00166,2025-11-11,Canada,Alberta,55+,Google
+C00167,2023-07-25,Australia,WA,35-44,Email
+C00168,2024-09-30,Australia,NSW,18-24,Instagram
+C00169,2025-04-27,Australia,VIC,35-44,Organic Search
+C00170,2024-03-15,USA,Texas,25-34,Google
+C00171,2024-12-29,UK,England,35-44,TikTok
+C00172,2026-01-24,Australia,ACT,18-24,Instagram
+C00173,2025-07-29,USA,Illinois,18-24,Instagram
+C00174,2023-06-13,Australia,VIC,45-54,Instagram
+C00175,2023-05-28,USA,Illinois,18-24,Instagram
+C00176,2023-10-21,Australia,NSW,45-54,Instagram
+C00177,2023-07-14,UK,England,25-34,TikTok
+C00178,2024-10-24,Australia,VIC,35-44,Direct
+C00179,2024-04-24,Germany,Other,35-44,Organic Search
+C00180,2023-05-03,Australia,NSW,25-34,TikTok
+C00181,2024-11-29,Australia,ACT,25-34,Instagram
+C00182,2025-08-22,Australia,NSW,18-24,Instagram
+C00183,2024-10-22,Germany,Berlin,18-24,Google
+C00184,2026-02-01,Canada,Other,25-34,Instagram
+C00185,2024-12-10,Australia,VIC,35-44,Google
+C00186,2024-01-31,UK,Wales,45-54,Google
+C00187,2025-06-30,Canada,British Columbia,45-54,Google
+C00188,2026-09-22,USA,California,35-44,Google
+C00189,2025-10-01,USA,Texas,35-44,Direct
+C00190,2026-03-11,Australia,QLD,35-44,Organic Search
+C00191,2023-11-13,Australia,VIC,25-34,Google
+C00192,2024-11-11,Canada,Quebec,45-54,Email
+C00193,2026-08-26,Germany,Bavaria,35-44,Referral
+C00194,2024-05-09,USA,Illinois,25-34,Google
+C00195,2024-07-09,Australia,VIC,18-24,Google
+C00196,2024-09-01,Australia,SA,25-34,Google
+C00197,2023-04-19,UK,Northern Ireland,25-34,Email
+C00198,2024-01-07,Canada,Other,45-54,Direct
+C00199,2025-05-04,Canada,British Columbia,25-34,Instagram
+C00200,2024-09-07,UK,England,25-34,Google
+C00201,2025-02-06,USA,Other,55+,TikTok
+C00202,2023-07-25,Australia,VIC,18-24,Google
+C00203,2025-04-26,Australia,VIC,25-34,Instagram
+C00204,2023-02-12,Canada,Ontario,18-24,Direct
+C00205,2025-05-14,USA,Florida,35-44,TikTok
+C00206,2026-06-22,Australia,WA,45-54,Direct
+C00207,2026-08-03,Australia,QLD,25-34,Direct
+C00208,2025-02-23,UK,England,45-54,Organic Search
+C00209,2024-04-20,Australia,NSW,25-34,Google
+C00210,2023-03-24,Australia,NT,45-54,TikTok
+C00211,2026-02-07,USA,Florida,35-44,Instagram
+C00212,2023-07-09,UK,England,35-44,TikTok
+C00213,2025-03-10,UK,England,18-24,Instagram
+C00214,2025-07-24,Australia,WA,55+,TikTok
+C00215,2023-09-08,UK,England,35-44,Instagram
+C00216,2023-10-18,Australia,VIC,25-34,Instagram
+C00217,2026-05-09,Australia,VIC,45-54,Instagram
+C00218,2023-11-22,UK,England,25-34,Instagram
+C00219,2025-04-16,USA,Illinois,45-54,Organic Search
+C00220,2024-05-22,Canada,Ontario,18-24,Organic Search
+C00221,2024-12-31,UK,Wales,35-44,Google
+C00222,2023-03-13,USA,California,25-34,Instagram
+C00223,2026-06-24,Australia,NSW,18-24,Instagram
+C00224,2024-10-02,Australia,TAS,18-24,Instagram
+C00225,2025-07-28,Australia,NSW,18-24,Instagram
+C00226,2024-08-30,Australia,QLD,25-34,Direct
+C00227,2024-07-19,Germany,Baden-Württemberg,25-34,Instagram
+C00228,2026-09-29,Australia,NSW,25-34,Google
+C00229,2023-02-23,Canada,Other,25-34,Instagram
+C00230,2024-06-11,USA,Florida,25-34,Instagram
+C00231,2024-09-02,UK,Scotland,35-44,Google
+C00232,2023-07-12,USA,Texas,18-24,TikTok
+C00233,2023-02-27,USA,Texas,45-54,Instagram
+C00234,2026-02-08,USA,California,45-54,Instagram
+C00235,2023-05-09,Australia,QLD,35-44,Google
+C00236,2024-12-06,UK,England,25-34,Instagram
+C00237,2025-05-01,Australia,WA,45-54,Instagram
+C00238,2026-09-11,Australia,NSW,18-24,Referral
+C00239,2023-01-08,USA,Other,18-24,TikTok
+C00240,2023-01-29,Australia,VIC,18-24,TikTok
+C00241,2026-02-09,Germany,Other,35-44,Google
+C00242,2025-08-04,Germany,Other,18-24,Google
+C00243,2023-05-11,Germany,Other,25-34,Google
+C00244,2023-07-07,Australia,WA,55+,TikTok
+C00245,2024-12-09,Australia,QLD,45-54,Organic Search
+C00246,2026-05-12,Germany,Berlin,25-34,Instagram
+C00247,2023-07-31,USA,California,18-24,Google
+C00248,2023-10-03,Germany,North Rhine-Westphalia,45-54,Google
+C00249,2026-01-01,Germany,Other,25-34,Direct
+C00250,2023-08-31,Canada,British Columbia,18-24,TikTok
+C00251,2026-01-30,Australia,WA,18-24,Google
+C00252,2025-09-13,Australia,NSW,45-54,Instagram
+C00253,2024-11-15,Canada,Ontario,35-44,TikTok
+C00254,2023-06-20,Australia,VIC,45-54,Instagram
+C00255,2024-10-14,Australia,QLD,45-54,Google
+C00256,2023-07-07,USA,Florida,25-34,Instagram
+C00257,2026-01-14,Germany,North Rhine-Westphalia,25-34,TikTok
+C00258,2023-02-21,UK,England,25-34,Instagram
+C00259,2023-04-21,USA,California,25-34,Google
+C00260,2025-05-26,Australia,QLD,25-34,Direct
+C00261,2025-12-02,USA,Texas,35-44,Instagram
+C00262,2023-07-30,Germany,Other,35-44,Google
+C00263,2026-05-08,Australia,NSW,45-54,Google
+C00264,2025-05-07,USA,Florida,25-34,Instagram
+C00265,2024-09-18,Canada,Ontario,35-44,Organic Search
+C00266,2025-11-15,UK,England,35-44,Instagram
+C00267,2023-10-26,UK,England,25-34,Google
+C00268,2026-01-05,UK,England,35-44,TikTok
+C00269,2025-07-12,Australia,QLD,18-24,TikTok
+C00270,2023-05-17,Australia,NSW,25-34,TikTok
+C00271,2025-11-09,Canada,British Columbia,18-24,Instagram
+C00272,2024-03-15,Canada,Alberta,25-34,Instagram
+C00273,2023-07-30,Canada,Alberta,25-34,Organic Search
+C00274,2025-01-21,Germany,North Rhine-Westphalia,35-44,Google
+C00275,2024-03-10,USA,Florida,55+,Direct
+C00276,2025-02-18,USA,California,35-44,Direct
+C00277,2026-05-15,UK,England,35-44,Direct
+C00278,2024-03-14,USA,Other,25-34,Google
+C00279,2024-10-27,UK,England,35-44,Google
+C00280,2025-12-01,UK,England,18-24,Organic Search
+C00281,2024-02-15,Canada,British Columbia,25-34,Google
+C00282,2025-03-16,Australia,QLD,25-34,Instagram
+C00283,2024-09-01,Australia,NSW,25-34,Direct
+C00284,2024-03-02,Australia,VIC,18-24,Direct
+C00285,2026-07-22,USA,Texas,18-24,Google
+C00286,2025-06-20,Australia,NSW,25-34,Instagram
+C00287,2025-07-30,USA,California,55+,Google
+C00288,2025-01-11,USA,Texas,25-34,Organic Search
+C00289,2026-05-28,Australia,VIC,25-34,Email
+C00290,2026-06-09,USA,California,18-24,Instagram
+C00291,2023-11-24,Australia,NSW,35-44,Instagram
+C00292,2023-02-21,Australia,VIC,25-34,Direct
+C00293,2024-01-11,Canada,Quebec,18-24,Google
+C00294,2023-09-20,Australia,QLD,25-34,Google
+C00295,2023-09-24,Australia,WA,18-24,Referral
+C00296,2023-12-25,USA,Texas,18-24,Instagram
+C00297,2026-09-02,UK,England,18-24,TikTok
+C00298,2026-09-09,Australia,VIC,18-24,Instagram
+C00299,2024-10-13,USA,Illinois,18-24,Google
+C00300,2023-02-15,Australia,QLD,25-34,Organic Search
+C00301,2024-08-22,Australia,VIC,35-44,Google
+C00302,2024-12-20,USA,Other,25-34,Referral
+C00303,2026-07-16,USA,California,25-34,TikTok
+C00304,2024-08-23,USA,New York,25-34,Google
+C00305,2024-01-16,UK,England,45-54,Instagram
+C00306,2023-04-28,Germany,Other,25-34,Google
+C00307,2023-04-26,USA,Other,18-24,Google
+C00308,2023-09-17,Australia,WA,35-44,Instagram
+C00309,2026-01-03,UK,England,18-24,Google
+C00310,2023-11-01,Australia,WA,25-34,Google
+C00311,2023-01-07,USA,California,25-34,Organic Search
+C00312,2024-01-01,Australia,SA,45-54,TikTok
+C00313,2024-06-06,Australia,NSW,25-34,Organic Search
+C00314,2026-05-23,Germany,Other,35-44,Instagram
+C00315,2024-03-04,Canada,Quebec,55+,Instagram
+C00316,2025-03-01,UK,England,18-24,TikTok
+C00317,2025-01-16,USA,New York,25-34,Google
+C00318,2024-01-02,Australia,QLD,25-34,Instagram
+C00319,2023-11-09,Australia,VIC,25-34,Organic Search
+C00320,2024-06-21,Australia,VIC,25-34,Organic Search
+C00321,2025-07-09,USA,Texas,45-54,Google
+C00322,2025-12-13,UK,England,35-44,Instagram
+C00323,2025-05-14,UK,Scotland,35-44,Organic Search
+C00324,2026-04-02,Australia,VIC,25-34,TikTok
+C00325,2025-02-20,Germany,Other,45-54,Organic Search
+C00326,2023-11-30,UK,England,55+,Organic Search
+C00327,2025-03-08,USA,California,45-54,Organic Search
+C00328,2023-12-14,USA,Other,18-24,Google
+C00329,2023-09-30,USA,Illinois,35-44,Instagram
+C00330,2025-08-20,Australia,NSW,18-24,TikTok
+C00331,2024-12-20,Australia,NSW,25-34,TikTok
+C00332,2024-05-14,UK,England,18-24,Organic Search
+C00333,2026-01-21,Australia,VIC,35-44,Instagram
+C00334,2024-11-15,Australia,NT,35-44,Instagram
+C00335,2023-03-20,Australia,ACT,18-24,Direct
+C00336,2024-09-13,Australia,QLD,25-34,Organic Search
+C00337,2026-05-25,Canada,Ontario,25-34,Email
+C00338,2025-08-04,UK,England,25-34,Organic Search
+C00339,2023-12-24,USA,California,18-24,TikTok
+C00340,2024-09-09,Australia,VIC,25-34,TikTok
+C00341,2024-05-21,USA,Texas,35-44,Direct
+C00342,2026-04-19,USA,Florida,18-24,TikTok
+C00343,2024-07-29,Australia,WA,18-24,TikTok
+C00344,2026-06-23,USA,Other,25-34,Instagram
+C00345,2023-09-01,Australia,QLD,55+,Google
+C00346,2024-05-20,USA,Florida,35-44,Organic Search
+C00347,2024-02-26,USA,Texas,35-44,Instagram
+C00348,2026-09-05,Australia,NSW,25-34,Instagram
+C00349,2026-01-15,Australia,ACT,25-34,Google
+C00350,2023-08-05,USA,California,18-24,Instagram
+C00351,2026-07-25,USA,Other,35-44,Instagram
+C00352,2025-10-05,Canada,Quebec,45-54,Google
+C00353,2026-04-07,UK,England,35-44,Email
+C00354,2023-11-26,Australia,QLD,45-54,Google
+C00355,2024-10-11,Australia,NSW,35-44,Instagram
+C00356,2024-01-26,USA,Other,18-24,Instagram
+C00357,2024-01-16,Australia,SA,45-54,TikTok
+C00358,2026-08-22,USA,Florida,18-24,Google
+C00359,2025-01-11,Germany,Bavaria,25-34,Direct
+C00360,2025-03-30,USA,New York,18-24,TikTok
+C00361,2024-11-03,Australia,SA,18-24,Organic Search
+C00362,2024-05-27,USA,Texas,25-34,Instagram
+C00363,2025-08-06,USA,Illinois,25-34,TikTok
+C00364,2026-04-26,USA,Illinois,25-34,Instagram
+C00365,2025-07-18,Germany,Other,25-34,Email
+C00366,2025-07-01,Australia,VIC,18-24,TikTok
+C00367,2024-10-05,Germany,Other,18-24,Google
+C00368,2024-03-02,Germany,Other,25-34,Instagram
+C00369,2024-05-16,Australia,VIC,25-34,Instagram
+C00370,2024-12-30,Australia,VIC,35-44,TikTok
+C00371,2026-07-07,Australia,ACT,35-44,Instagram
+C00372,2023-03-12,Australia,VIC,45-54,TikTok
+C00373,2024-04-22,Australia,WA,35-44,Instagram
+C00374,2026-04-16,UK,England,25-34,TikTok
+C00375,2024-04-01,Australia,VIC,35-44,Organic Search
+C00376,2023-07-08,Australia,SA,25-34,Organic Search
+C00377,2023-10-18,Canada,Quebec,25-34,Organic Search
+C00378,2025-07-08,Australia,NSW,35-44,Instagram
+C00379,2023-10-19,Canada,Ontario,25-34,Instagram
+C00380,2025-01-25,Australia,QLD,35-44,TikTok
+C00381,2026-07-30,Australia,VIC,45-54,Google
+C00382,2024-01-12,UK,England,45-54,Google
+C00383,2026-03-25,USA,Other,45-54,Instagram
+C00384,2024-05-22,Canada,Ontario,25-34,Instagram
+C00385,2024-06-11,UK,England,25-34,Instagram
+C00386,2024-07-12,Canada,Ontario,25-34,Direct
+C00387,2026-04-25,Australia,WA,25-34,Instagram
+C00388,2025-11-20,Australia,VIC,35-44,TikTok
+C00389,2023-09-17,UK,Wales,35-44,Instagram
+C00390,2024-02-25,Canada,Quebec,35-44,TikTok
+C00391,2023-10-31,Germany,Bavaria,25-34,Google
+C00392,2025-07-30,USA,California,18-24,Direct
+C00393,2025-11-28,Australia,VIC,25-34,Direct
+C00394,2024-06-25,UK,England,18-24,Google
+C00395,2026-07-25,Australia,NSW,45-54,Email
+C00396,2026-05-11,Germany,Other,25-34,Referral
+C00397,2025-12-25,Canada,Quebec,18-24,Direct
+C00398,2023-04-18,USA,Texas,18-24,Direct
+C00399,2023-09-25,UK,England,35-44,Instagram
+C00400,2023-08-10,UK,England,35-44,TikTok
+C00401,2026-01-18,Australia,VIC,25-34,Instagram
+C00402,2024-11-23,Germany,North Rhine-Westphalia,18-24,Instagram
+C00403,2023-09-12,USA,California,25-34,Referral
+C00404,2023-09-10,Canada,British Columbia,25-34,Google
+C00405,2023-09-14,Australia,QLD,35-44,Organic Search
+C00406,2024-01-18,Canada,Quebec,35-44,Organic Search
+C00407,2024-03-17,Australia,WA,25-34,Direct
+C00408,2024-08-21,Australia,WA,18-24,Referral
+C00409,2026-01-18,Germany,Hesse,55+,Instagram
+C00410,2024-01-25,Australia,WA,25-34,Instagram
+C00411,2024-08-04,Australia,VIC,35-44,Google
+C00412,2025-12-03,Germany,North Rhine-Westphalia,18-24,Instagram
+C00413,2024-08-20,Germany,Bavaria,25-34,Instagram
+C00414,2023-01-19,USA,California,18-24,Google
+C00415,2026-01-29,USA,New York,25-34,Organic Search
+C00416,2024-08-29,USA,Other,55+,TikTok
+C00417,2023-02-02,Australia,VIC,25-34,Google
+C00418,2026-06-06,Australia,VIC,18-24,TikTok
+C00419,2025-05-11,UK,England,18-24,Instagram
+C00420,2023-06-04,UK,Wales,25-34,Instagram
+C00421,2025-06-23,UK,England,18-24,Organic Search
+C00422,2026-06-23,UK,England,18-24,TikTok
+C00423,2024-02-09,Australia,VIC,35-44,Organic Search
+C00424,2025-04-23,USA,California,25-34,Instagram
+C00425,2026-03-30,Australia,ACT,25-34,Direct
+C00426,2025-01-16,USA,Other,45-54,TikTok
+C00427,2026-02-14,USA,California,18-24,TikTok
+C00428,2023-09-28,Canada,Other,55+,TikTok
+C00429,2025-02-08,Australia,QLD,25-34,Direct
+C00430,2023-06-21,Australia,WA,45-54,TikTok
+C00431,2023-10-01,Australia,NSW,35-44,TikTok
+C00432,2023-09-16,UK,England,45-54,Referral
+C00433,2026-03-04,USA,Florida,55+,Organic Search
+C00434,2024-02-26,Australia,QLD,25-34,Google
+C00435,2026-04-24,Australia,VIC,55+,Organic Search
+C00436,2023-12-30,UK,England,25-34,Google
+C00437,2024-01-13,Australia,NSW,25-34,Instagram
+C00438,2024-08-02,Canada,British Columbia,25-34,TikTok
+C00439,2025-06-09,UK,England,25-34,Email
+C00440,2024-12-22,Australia,QLD,18-24,Email
+C00441,2026-05-04,Australia,ACT,25-34,Google
+C00442,2025-05-30,Germany,North Rhine-Westphalia,25-34,Google
+C00443,2026-01-26,Australia,QLD,35-44,Instagram
+C00444,2024-08-27,Australia,NSW,45-54,Referral
+C00445,2023-01-22,Canada,Alberta,25-34,Referral
+C00446,2026-04-10,Germany,North Rhine-Westphalia,25-34,TikTok
+C00447,2024-01-18,Germany,Other,25-34,Organic Search
+C00448,2023-05-14,UK,England,18-24,Organic Search
+C00449,2025-11-14,Australia,TAS,18-24,TikTok
+C00450,2024-05-17,Australia,QLD,25-34,Instagram
+C00451,2026-04-23,UK,England,25-34,Google
+C00452,2026-01-13,USA,Illinois,55+,TikTok
+C00453,2023-05-24,USA,Other,25-34,TikTok
+C00454,2023-08-12,Germany,Hesse,25-34,Google
+C00455,2023-08-08,Australia,VIC,25-34,Email
+C00456,2023-06-28,USA,Other,18-24,Instagram
+C00457,2024-03-08,Australia,QLD,25-34,Google
+C00458,2023-09-22,USA,Other,35-44,TikTok
+C00459,2025-08-11,Australia,VIC,25-34,TikTok
+C00460,2024-03-04,Australia,QLD,25-34,TikTok
+C00461,2024-02-20,Australia,NSW,55+,Instagram
+C00462,2024-12-27,USA,Illinois,45-54,Instagram
+C00463,2023-07-16,UK,England,35-44,TikTok
+C00464,2025-12-12,USA,Illinois,25-34,TikTok
+C00465,2024-04-24,Germany,Other,35-44,Instagram
+C00466,2026-09-15,Australia,VIC,18-24,Organic Search
+C00467,2026-06-28,Australia,ACT,25-34,Google
+C00468,2025-06-08,Canada,Quebec,18-24,TikTok
+C00469,2025-07-13,Australia,SA,25-34,Direct
+C00470,2023-05-03,Germany,Other,25-34,Instagram
+C00471,2026-09-24,Australia,NSW,18-24,Instagram
+C00472,2025-02-16,Germany,Other,55+,Organic Search
+C00473,2023-12-14,Australia,SA,45-54,TikTok
+C00474,2023-01-29,Canada,Quebec,35-44,TikTok
+C00475,2025-09-01,USA,Texas,25-34,Direct
+C00476,2023-02-04,Germany,Other,45-54,Organic Search
+C00477,2024-09-14,Australia,WA,18-24,Referral
+C00478,2026-08-10,USA,Other,35-44,Google
+C00479,2024-08-11,Germany,Other,18-24,Google
+C00480,2026-03-16,USA,Florida,35-44,Google
+C00481,2025-12-26,USA,Other,25-34,Instagram
+C00482,2025-06-22,UK,England,45-54,TikTok
+C00483,2024-06-03,USA,New York,55+,Instagram
+C00484,2023-05-02,USA,California,18-24,Email
+C00485,2023-12-06,USA,Texas,25-34,TikTok
+C00486,2023-06-24,Germany,Bavaria,55+,TikTok
+C00487,2024-08-19,Australia,NSW,25-34,Google
+C00488,2024-03-26,Australia,QLD,45-54,Instagram
+C00489,2024-07-10,Germany,Baden-Württemberg,25-34,Instagram
+C00490,2026-03-05,Canada,Quebec,25-34,Google
+C00491,2025-11-05,USA,Texas,25-34,Instagram
+C00492,2026-09-18,USA,Florida,18-24,TikTok
+C00493,2026-05-03,Australia,VIC,35-44,Direct
+C00494,2023-01-09,Australia,VIC,25-34,Direct
+C00495,2023-11-30,USA,Illinois,25-34,TikTok
+C00496,2026-09-18,Australia,QLD,25-34,Instagram
+C00497,2025-10-13,USA,Illinois,25-34,Direct
+C00498,2023-11-23,Australia,NSW,45-54,Direct
+C00499,2023-01-15,Germany,Bavaria,55+,Instagram
+C00500,2025-04-18,Germany,Other,25-34,Organic Search
+C00501,2023-08-14,UK,England,45-54,Instagram
+C00502,2023-04-23,USA,Florida,35-44,Organic Search
+C00503,2023-01-01,Australia,VIC,25-34,Referral
+C00504,2023-09-23,Canada,Ontario,55+,Instagram
+C00505,2026-05-16,UK,England,18-24,Direct
+C00506,2025-08-09,Australia,NSW,18-24,TikTok
+C00507,2023-11-02,Germany,Hesse,45-54,Referral
+C00508,2023-01-12,Canada,Quebec,25-34,Google
+C00509,2026-09-30,Germany,Berlin,45-54,Direct
+C00510,2025-07-25,UK,England,45-54,Instagram
+C00511,2024-02-24,USA,Other,18-24,Google
+C00512,2025-06-07,USA,Other,45-54,Instagram
+C00513,2023-06-20,Germany,Other,25-34,Referral
+C00514,2023-05-14,Canada,Ontario,25-34,Organic Search
+C00515,2025-08-22,Australia,VIC,35-44,Direct
+C00516,2025-11-14,Australia,VIC,45-54,Email
+C00517,2026-04-28,Australia,QLD,18-24,Instagram
+C00518,2026-03-10,Canada,Other,25-34,Google
+C00519,2024-10-19,Germany,Bavaria,35-44,Instagram
+C00520,2026-08-31,Australia,SA,35-44,Instagram
+C00521,2026-09-04,USA,California,35-44,Instagram
+C00522,2026-01-20,Australia,SA,18-24,Google
+C00523,2023-06-28,Germany,Bavaria,25-34,Instagram
+C00524,2025-12-15,Canada,Ontario,25-34,Instagram
+C00525,2026-03-24,Canada,Quebec,35-44,Instagram
+C00526,2023-04-21,USA,Texas,25-34,Instagram
+C00527,2023-05-17,USA,Texas,18-24,Referral
+C00528,2023-08-20,Australia,NSW,55+,Organic Search
+C00529,2025-09-18,Australia,WA,18-24,Referral
+C00530,2024-04-12,Canada,Quebec,55+,Google
+C00531,2025-01-01,Canada,Ontario,35-44,Instagram
+C00532,2024-04-25,Germany,Berlin,45-54,Organic Search
+C00533,2025-12-27,Germany,Other,25-34,Google
+C00534,2025-03-24,USA,Texas,18-24,Instagram
+C00535,2026-06-26,UK,England,35-44,Instagram
+C00536,2025-09-20,Germany,North Rhine-Westphalia,45-54,Instagram
+C00537,2023-11-19,Canada,Ontario,35-44,Instagram
+C00538,2025-07-10,Australia,QLD,18-24,Google
+C00539,2025-06-22,USA,California,35-44,TikTok
+C00540,2024-08-28,Australia,NSW,35-44,Instagram
+C00541,2024-03-04,Germany,Other,35-44,Instagram
+C00542,2026-07-16,USA,California,35-44,Organic Search
+C00543,2023-05-28,Australia,NSW,45-54,Instagram
+C00544,2026-02-15,UK,England,35-44,Google
+C00545,2025-04-29,USA,Other,18-24,Direct
+C00546,2024-01-02,Australia,NSW,25-34,Instagram
+C00547,2025-04-29,Australia,WA,18-24,Instagram
+C00548,2025-12-25,UK,England,25-34,Google
+C00549,2025-03-23,USA,California,25-34,Google
+C00550,2023-06-24,UK,England,18-24,TikTok
+C00551,2024-08-10,USA,Other,25-34,Organic Search
+C00552,2024-05-09,Canada,Quebec,18-24,Instagram
+C00553,2025-08-30,USA,Other,35-44,TikTok
+C00554,2026-02-11,USA,Other,55+,Google
+C00555,2026-02-08,Canada,Ontario,18-24,Instagram
+C00556,2026-03-16,USA,Texas,55+,TikTok
+C00557,2023-02-04,Australia,QLD,25-34,Instagram
+C00558,2025-09-25,Australia,NSW,25-34,Google
+C00559,2026-08-25,UK,England,18-24,Instagram
+C00560,2024-06-21,USA,Other,25-34,Google
+C00561,2025-01-19,UK,England,35-44,Google
+C00562,2025-11-03,Australia,VIC,35-44,Direct
+C00563,2024-01-09,Australia,WA,18-24,Instagram
+C00564,2024-07-10,Australia,NSW,18-24,Google
+C00565,2023-08-21,Australia,WA,25-34,Google
+C00566,2024-12-05,USA,Florida,25-34,Organic Search
+C00567,2024-07-16,Australia,QLD,18-24,TikTok
+C00568,2025-07-27,USA,California,25-34,TikTok
+C00569,2025-06-05,Germany,Berlin,35-44,Organic Search
+C00570,2024-12-26,Australia,NSW,45-54,Direct
+C00571,2026-07-22,USA,New York,25-34,Google
+C00572,2023-03-17,UK,England,45-54,Google
+C00573,2024-03-14,Australia,QLD,25-34,Direct
+C00574,2024-11-29,USA,Other,25-34,Referral
+C00575,2026-08-05,Canada,Ontario,18-24,Direct
+C00576,2025-07-03,Germany,North Rhine-Westphalia,35-44,Google
+C00577,2025-06-09,Australia,VIC,55+,Instagram
+C00578,2024-11-22,Germany,Other,35-44,Google
+C00579,2023-09-10,USA,Illinois,25-34,Organic Search
+C00580,2026-02-23,Australia,NSW,35-44,Google
+C00581,2026-04-15,USA,Texas,18-24,Google
+C00582,2025-11-26,Germany,Baden-Württemberg,45-54,Direct
+C00583,2024-02-14,USA,New York,25-34,Google
+C00584,2023-05-07,Australia,NSW,25-34,Direct
+C00585,2026-04-06,USA,Other,25-34,Google
+C00586,2024-08-14,Australia,VIC,35-44,Google
+C00587,2023-10-21,Australia,QLD,18-24,Google
+C00588,2026-09-28,Australia,NSW,35-44,Organic Search
+C00589,2025-10-16,Australia,NSW,18-24,Instagram
+C00590,2023-11-06,Australia,QLD,35-44,Instagram
+C00591,2024-10-23,Australia,QLD,45-54,Referral
+C00592,2024-06-11,USA,Other,35-44,Instagram
+C00593,2024-06-23,Australia,VIC,25-34,TikTok
+C00594,2024-02-23,Australia,VIC,25-34,TikTok
+C00595,2024-03-19,Canada,British Columbia,18-24,Google
+C00596,2024-11-15,USA,New York,35-44,TikTok
+C00597,2025-04-19,UK,England,25-34,Instagram
+C00598,2023-08-24,Australia,VIC,25-34,TikTok
+C00599,2023-08-02,Australia,VIC,25-34,Google
+C00600,2023-03-26,Australia,SA,18-24,TikTok
+C00601,2025-03-04,Australia,VIC,35-44,Instagram
+C00602,2023-03-26,Australia,NSW,18-24,TikTok
+C00603,2023-03-06,Australia,VIC,35-44,Instagram
+C00604,2024-10-24,Australia,NSW,25-34,Instagram
+C00605,2024-09-18,Australia,VIC,18-24,Instagram
+C00606,2023-03-05,USA,New York,25-34,Instagram
+C00607,2026-09-28,Australia,VIC,18-24,Direct
+C00608,2025-07-27,Australia,WA,25-34,Instagram
+C00609,2025-07-07,USA,Texas,35-44,Email
+C00610,2026-03-27,UK,England,18-24,Referral
+C00611,2024-05-05,Australia,SA,45-54,TikTok
+C00612,2026-06-02,UK,England,18-24,Instagram
+C00613,2023-11-09,USA,New York,18-24,Google
+C00614,2024-09-06,Australia,NSW,35-44,Organic Search
+C00615,2025-07-07,Canada,Ontario,25-34,Google
+C00616,2025-03-23,Germany,Other,18-24,Instagram
+C00617,2025-07-28,Australia,NT,25-34,TikTok
+C00618,2026-01-16,Australia,QLD,25-34,Direct
+C00619,2026-08-19,Canada,Quebec,45-54,Organic Search
+C00620,2024-11-10,UK,England,25-34,Instagram
+C00621,2024-03-10,Australia,NSW,35-44,TikTok
+C00622,2024-11-12,Australia,VIC,45-54,Instagram
+C00623,2026-03-04,Australia,NSW,25-34,Instagram
+C00624,2025-12-09,USA,Other,45-54,Direct
+C00625,2023-12-06,USA,California,25-34,Instagram
+C00626,2023-12-13,Australia,QLD,55+,Instagram
+C00627,2024-10-07,USA,Texas,18-24,Instagram
+C00628,2024-10-10,UK,England,35-44,Direct
+C00629,2023-09-02,Australia,VIC,25-34,Organic Search
+C00630,2023-04-19,Australia,NSW,25-34,TikTok
+C00631,2024-06-16,UK,England,35-44,Organic Search
+C00632,2026-01-18,Canada,Ontario,35-44,Instagram
+C00633,2023-10-23,USA,Illinois,18-24,Google
+C00634,2023-04-22,USA,Other,18-24,Google
+C00635,2026-04-15,Australia,SA,35-44,Instagram
+C00636,2023-12-09,USA,Texas,35-44,Google
+C00637,2023-04-11,USA,Florida,55+,Email
+C00638,2024-09-20,Australia,VIC,35-44,Instagram
+C00639,2023-01-28,Australia,NT,55+,Instagram
+C00640,2025-07-25,Australia,SA,35-44,Instagram
+C00641,2023-02-27,Australia,NSW,25-34,Instagram
+C00642,2023-10-24,Australia,WA,18-24,Email
+C00643,2023-05-14,Australia,NSW,35-44,Google
+C00644,2026-09-16,Australia,QLD,35-44,Google
+C00645,2023-09-06,Australia,VIC,18-24,Organic Search
+C00646,2025-10-17,Canada,Alberta,25-34,Instagram
+C00647,2024-07-03,USA,California,55+,Google
+C00648,2025-06-20,UK,England,25-34,Google
+C00649,2026-01-03,UK,England,25-34,TikTok
+C00650,2025-04-13,USA,Other,25-34,Referral
+C00651,2026-04-06,Australia,VIC,18-24,Organic Search
+C00652,2025-02-09,USA,Texas,25-34,Google
+C00653,2026-06-02,USA,Texas,25-34,Direct
+C00654,2023-05-26,UK,England,18-24,Instagram
+C00655,2026-06-18,USA,California,35-44,Instagram
+C00656,2025-06-11,Australia,SA,25-34,Instagram
+C00657,2023-12-10,Australia,NSW,45-54,Google
+C00658,2025-11-24,Australia,NSW,45-54,Google
+C00659,2024-12-02,USA,Florida,18-24,TikTok
+C00660,2023-01-01,USA,Florida,35-44,Email
+C00661,2023-06-02,Australia,QLD,25-34,Google
+C00662,2024-03-04,Germany,Hesse,45-54,Google
+C00663,2024-05-22,USA,Other,18-24,Instagram
+C00664,2026-02-23,Australia,NSW,35-44,Instagram
+C00665,2024-05-05,Australia,NT,35-44,TikTok
+C00666,2023-12-11,Australia,WA,25-34,Google
+C00667,2023-08-09,Australia,VIC,18-24,Direct
+C00668,2024-12-23,Australia,SA,35-44,Instagram
+C00669,2025-11-14,Australia,VIC,35-44,Instagram
+C00670,2024-06-11,Australia,WA,25-34,Google
+C00671,2026-04-20,Australia,NSW,35-44,Instagram
+C00672,2025-04-20,Canada,Other,25-34,Instagram
+C00673,2025-12-01,Australia,WA,35-44,Organic Search
+C00674,2024-04-25,USA,Other,18-24,Instagram
+C00675,2025-07-18,USA,Other,45-54,TikTok
+C00676,2025-05-21,Germany,Bavaria,25-34,Instagram
+C00677,2023-12-11,Australia,VIC,25-34,Instagram
+C00678,2023-02-14,Australia,NSW,18-24,Google
+C00679,2023-01-21,Germany,North Rhine-Westphalia,18-24,Organic Search
+C00680,2025-12-29,Canada,British Columbia,25-34,Google
+C00681,2025-05-22,Canada,Ontario,25-34,Organic Search
+C00682,2023-02-17,Australia,ACT,45-54,Instagram
+C00683,2024-07-04,Australia,QLD,18-24,Organic Search
+C00684,2023-10-14,UK,England,25-34,Instagram
+C00685,2025-09-28,Germany,North Rhine-Westphalia,25-34,TikTok
+C00686,2025-10-30,USA,Other,18-24,TikTok
+C00687,2024-06-25,USA,Other,18-24,Email
+C00688,2025-01-25,Australia,NSW,25-34,Google
+C00689,2023-10-01,UK,England,25-34,Instagram
+C00690,2025-08-13,Australia,QLD,25-34,Instagram
+C00691,2024-08-22,Australia,VIC,25-34,Direct
+C00692,2024-01-16,USA,New York,25-34,Google
+C00693,2026-09-14,USA,Florida,18-24,Organic Search
+C00694,2024-04-23,Australia,VIC,25-34,Instagram
+C00695,2023-01-15,Australia,NSW,55+,Google
+C00696,2024-05-30,USA,California,25-34,Instagram
+C00697,2023-07-10,Australia,VIC,35-44,Referral
+C00698,2026-04-06,USA,California,25-34,TikTok
+C00699,2024-09-12,Australia,ACT,35-44,Email
+C00700,2026-03-06,USA,New York,35-44,Instagram
+C00701,2023-06-03,USA,Other,25-34,TikTok
+C00702,2026-05-17,Australia,NSW,55+,TikTok
+C00703,2023-09-29,Australia,NSW,18-24,Google
+C00704,2023-05-23,Australia,NSW,18-24,Direct
+C00705,2025-12-28,Australia,NSW,35-44,Email
+C00706,2023-09-04,Germany,North Rhine-Westphalia,35-44,Direct
+C00707,2026-07-08,Australia,QLD,18-24,Organic Search
+C00708,2025-02-26,Canada,Ontario,25-34,Instagram
+C00709,2023-03-20,Australia,QLD,18-24,Instagram
+C00710,2024-09-14,UK,England,25-34,Referral
+C00711,2024-06-08,UK,England,35-44,Instagram
+C00712,2025-02-10,USA,California,25-34,Organic Search
+C00713,2025-07-26,USA,Other,25-34,Organic Search
+C00714,2026-09-15,USA,Florida,25-34,TikTok
+C00715,2026-04-27,Australia,VIC,18-24,Referral
+C00716,2026-01-23,Germany,Other,25-34,Google
+C00717,2024-09-08,Canada,Ontario,35-44,Google
+C00718,2025-10-28,Germany,Other,55+,Instagram
+C00719,2023-03-08,Australia,ACT,45-54,Google
+C00720,2023-07-10,UK,England,18-24,Instagram
+C00721,2025-02-06,Germany,North Rhine-Westphalia,45-54,Google
+C00722,2024-06-04,Australia,VIC,35-44,Direct
+C00723,2025-09-16,Australia,NSW,35-44,Email
+C00724,2026-02-14,UK,England,25-34,Instagram
+C00725,2023-09-24,USA,Other,25-34,Google
+C00726,2024-04-29,Canada,Ontario,25-34,Email
+C00727,2026-08-14,Australia,NSW,18-24,Instagram
+C00728,2026-04-02,UK,Northern Ireland,18-24,Instagram
+C00729,2024-01-11,Australia,WA,18-24,Instagram
+C00730,2024-10-14,Australia,QLD,25-34,TikTok
+C00731,2026-07-15,Australia,NSW,35-44,Instagram
+C00732,2024-07-02,Canada,British Columbia,25-34,Referral
+C00733,2026-01-02,UK,England,18-24,Google
+C00734,2023-03-14,USA,Florida,55+,Google
+C00735,2023-11-04,Australia,VIC,55+,Instagram
+C00736,2023-07-18,Canada,Other,35-44,Google
+C00737,2026-02-27,Australia,NSW,55+,TikTok
+C00738,2024-07-25,Canada,Ontario,25-34,Organic Search
+C00739,2025-03-01,USA,Florida,55+,Organic Search
+C00740,2026-03-20,Australia,NSW,18-24,TikTok
+C00741,2026-05-14,USA,Other,25-34,Email
+C00742,2023-06-28,Australia,QLD,18-24,Organic Search
+C00743,2023-07-16,UK,England,18-24,Organic Search
+C00744,2025-01-04,USA,California,18-24,Instagram
+C00745,2023-03-30,Australia,NSW,35-44,Instagram
+C00746,2025-03-09,Canada,Quebec,35-44,Instagram
+C00747,2025-02-26,Australia,VIC,25-34,TikTok
+C00748,2025-01-17,USA,Texas,18-24,Google
+C00749,2026-04-21,Germany,Other,35-44,Google
+C00750,2023-07-28,USA,California,35-44,Direct
+C00751,2024-05-07,Australia,NSW,25-34,Direct
+C00752,2026-02-27,Germany,North Rhine-Westphalia,35-44,Email
+C00753,2024-10-26,USA,California,25-34,Google
+C00754,2025-11-02,Australia,VIC,25-34,TikTok
+C00755,2025-05-20,Australia,ACT,45-54,Instagram
+C00756,2025-01-01,UK,England,25-34,Instagram
+C00757,2026-02-03,USA,Other,25-34,Instagram
+C00758,2024-11-28,USA,Florida,45-54,Google
+C00759,2026-01-27,Canada,Ontario,35-44,Google
+C00760,2024-08-16,UK,England,18-24,Direct
+C00761,2025-06-04,Australia,NSW,18-24,Instagram
+C00762,2025-05-01,Australia,WA,18-24,Organic Search
+C00763,2026-04-30,Australia,VIC,35-44,Google
+C00764,2023-11-21,UK,England,25-34,Instagram
+C00765,2025-09-05,Australia,VIC,18-24,Google
+C00766,2025-08-13,USA,Texas,55+,Instagram
+C00767,2025-06-12,UK,England,25-34,TikTok
+C00768,2026-09-03,Canada,Quebec,18-24,Google
+C00769,2023-05-24,Australia,NSW,25-34,Instagram
+C00770,2024-01-19,Canada,Quebec,35-44,Instagram
+C00771,2023-08-04,Australia,NSW,18-24,Google
+C00772,2023-11-20,Canada,Alberta,25-34,Email
+C00773,2025-11-04,Australia,SA,35-44,Google
+C00774,2023-08-05,Australia,TAS,25-34,Organic Search
+C00775,2025-08-08,UK,England,25-34,TikTok
+C00776,2023-07-02,Australia,NSW,25-34,Email
+C00777,2023-09-27,Australia,QLD,18-24,Direct
+C00778,2025-08-02,UK,England,18-24,TikTok
+C00779,2025-05-19,UK,England,25-34,TikTok
+C00780,2024-04-11,USA,Other,18-24,Direct
+C00781,2023-11-01,UK,England,18-24,Google
+C00782,2026-03-13,USA,Other,45-54,Google
+C00783,2023-04-21,Australia,NSW,55+,Instagram
+C00784,2025-10-10,Australia,QLD,35-44,Direct
+C00785,2023-08-20,Australia,QLD,45-54,Organic Search
+C00786,2024-08-17,Germany,Other,18-24,Instagram
+C00787,2026-07-20,USA,Illinois,55+,TikTok
+C00788,2023-06-22,USA,Illinois,18-24,Google
+C00789,2025-08-30,USA,California,55+,Instagram
+C00790,2025-10-27,Germany,Hesse,55+,Referral
+C00791,2026-03-24,Australia,VIC,35-44,Instagram
+C00792,2024-06-29,USA,Other,55+,Instagram
+C00793,2024-07-01,USA,New York,25-34,TikTok
+C00794,2024-06-01,USA,Other,25-34,Organic Search
+C00795,2025-07-02,Australia,VIC,25-34,Instagram
+C00796,2023-08-03,Canada,Ontario,25-34,TikTok
+C00797,2023-05-14,Germany,Other,18-24,Google
+C00798,2023-10-12,USA,California,35-44,Instagram
+C00799,2026-02-23,UK,England,55+,Instagram
+C00800,2024-11-16,Germany,North Rhine-Westphalia,18-24,TikTok
+C00801,2026-03-21,UK,Wales,35-44,Instagram
+C00802,2023-11-27,Australia,QLD,45-54,Email
+C00803,2026-02-12,USA,Texas,55+,Organic Search
+C00804,2025-06-12,USA,Texas,55+,Referral
+C00805,2026-07-31,USA,Texas,25-34,Instagram
+C00806,2025-06-17,UK,England,55+,Referral
+C00807,2026-01-03,Germany,Other,35-44,Google
+C00808,2026-04-04,Germany,North Rhine-Westphalia,18-24,Google
+C00809,2026-04-27,USA,California,25-34,Instagram
+C00810,2023-03-19,Australia,VIC,35-44,Instagram
+C00811,2025-08-04,Germany,Other,18-24,TikTok
+C00812,2024-11-18,Canada,Alberta,35-44,Google
+C00813,2023-01-21,Australia,NSW,35-44,Instagram
+C00814,2024-07-19,Germany,North Rhine-Westphalia,18-24,TikTok
+C00815,2026-04-22,Canada,Ontario,25-34,Instagram
+C00816,2026-05-30,USA,Other,35-44,TikTok
+C00817,2025-04-06,USA,Texas,25-34,Google
+C00818,2026-09-13,Australia,QLD,18-24,Direct
+C00819,2023-06-28,Australia,QLD,18-24,Direct
+C00820,2026-02-09,Australia,NSW,25-34,Google
+C00821,2025-12-18,Canada,Ontario,45-54,Google
+C00822,2026-09-12,Australia,VIC,18-24,Google
+C00823,2025-06-23,Australia,QLD,35-44,Organic Search
+C00824,2024-10-30,Australia,WA,18-24,Google
+C00825,2023-07-10,USA,Illinois,25-34,Instagram
+C00826,2026-05-08,Germany,Hesse,45-54,Instagram
+C00827,2026-08-28,Australia,VIC,35-44,Google
+C00828,2024-12-08,Australia,ACT,18-24,Google
+C00829,2025-11-24,UK,England,25-34,Direct
+C00830,2024-01-14,USA,Texas,18-24,Instagram
+C00831,2024-01-22,Australia,ACT,25-34,Google
+C00832,2023-08-25,USA,Illinois,35-44,Organic Search
+C00833,2024-09-07,Australia,QLD,18-24,Direct
+C00834,2023-10-10,Australia,QLD,25-34,Google
+C00835,2023-01-01,USA,Other,25-34,Google
+C00836,2024-04-08,USA,Illinois,45-54,Google
+C00837,2026-06-07,Germany,North Rhine-Westphalia,55+,Email
+C00838,2025-08-24,Australia,NSW,18-24,Instagram
+C00839,2023-06-21,USA,Other,35-44,Email
+C00840,2026-01-15,USA,Texas,25-34,TikTok
+C00841,2026-02-20,Australia,NSW,25-34,Google
+C00842,2025-04-22,UK,England,35-44,Instagram
+C00843,2026-08-14,Australia,NSW,45-54,Google
+C00844,2024-11-20,Germany,Berlin,55+,Google
+C00845,2024-07-28,Australia,TAS,25-34,Instagram
+C00846,2023-06-14,USA,Texas,25-34,TikTok
+C00847,2024-01-18,Australia,VIC,35-44,Referral
+C00848,2023-07-28,Germany,North Rhine-Westphalia,25-34,TikTok
+C00849,2023-08-12,USA,Other,25-34,Organic Search
+C00850,2023-01-03,USA,Illinois,25-34,Instagram
+C00851,2024-01-07,Australia,NSW,35-44,Google
+C00852,2024-09-02,UK,England,18-24,Instagram
+C00853,2023-04-26,Australia,WA,18-24,TikTok
+C00854,2026-07-17,Canada,Alberta,45-54,Email
+C00855,2024-03-22,Australia,SA,18-24,TikTok
+C00856,2026-06-30,Australia,VIC,25-34,Instagram
+C00857,2026-09-02,Australia,QLD,18-24,Google
+C00858,2024-02-19,USA,Florida,18-24,TikTok
+C00859,2026-01-23,USA,Other,18-24,Google
+C00860,2025-06-10,Australia,QLD,18-24,Direct
+C00861,2025-11-13,UK,England,45-54,Organic Search
+C00862,2024-10-24,USA,Illinois,25-34,TikTok
+C00863,2025-12-09,USA,California,55+,Google
+C00864,2024-12-18,USA,New York,25-34,Instagram
+C00865,2026-09-20,USA,Other,25-34,Instagram
+C00866,2026-01-07,USA,Other,25-34,Google
+C00867,2025-11-16,Australia,VIC,25-34,Google
+C00868,2023-09-28,Australia,VIC,35-44,TikTok
+C00869,2024-07-15,Canada,Ontario,25-34,TikTok
+C00870,2025-03-14,Germany,Other,25-34,Instagram
+C00871,2023-09-04,Australia,WA,45-54,Google
+C00872,2024-01-22,Australia,VIC,55+,Instagram
+C00873,2024-12-02,USA,New York,45-54,Instagram
+C00874,2024-07-12,USA,Other,25-34,Direct
+C00875,2025-08-30,Australia,QLD,35-44,Instagram
+C00876,2025-09-10,Australia,NSW,25-34,Google
+C00877,2023-12-18,UK,England,25-34,Instagram
+C00878,2026-07-03,UK,England,18-24,Direct
+C00879,2026-05-30,Australia,NSW,25-34,TikTok
+C00880,2025-01-22,Australia,NSW,18-24,Instagram
+C00881,2025-02-19,Australia,QLD,25-34,Google
+C00882,2025-10-21,UK,Scotland,45-54,Organic Search
+C00883,2024-06-29,Australia,QLD,18-24,Referral
+C00884,2023-03-20,Australia,QLD,18-24,Instagram
+C00885,2026-06-13,UK,England,18-24,Direct
+C00886,2023-11-30,Australia,NSW,55+,Email
+C00887,2025-06-07,UK,England,25-34,Email
+C00888,2026-01-26,Australia,VIC,25-34,TikTok
+C00889,2026-01-10,Australia,QLD,35-44,TikTok
+C00890,2024-05-16,Australia,NT,45-54,Google
+C00891,2025-02-03,UK,England,25-34,Organic Search
+C00892,2025-07-09,Canada,Quebec,35-44,Google
+C00893,2024-07-03,Canada,Alberta,35-44,TikTok
+C00894,2023-01-14,Australia,VIC,35-44,Google
+C00895,2024-01-27,UK,England,18-24,Organic Search
+C00896,2023-11-06,Australia,QLD,45-54,Direct
+C00897,2024-01-21,Australia,QLD,25-34,Instagram
+C00898,2026-05-17,Canada,Ontario,25-34,Direct
+C00899,2025-08-31,Australia,NSW,25-34,Google
+C00900,2026-01-22,Australia,WA,18-24,Direct
+C00901,2026-01-21,Australia,NSW,18-24,Google
+C00902,2023-12-06,Australia,VIC,35-44,Google
+C00903,2024-08-19,Australia,QLD,18-24,Email
+C00904,2025-01-26,USA,California,25-34,Instagram
+C00905,2025-11-11,USA,Other,25-34,Direct
+C00906,2023-10-18,Canada,Ontario,18-24,Google
+C00907,2023-11-02,Canada,Other,55+,Google
+C00908,2024-09-25,Australia,NSW,18-24,Google
+C00909,2026-02-25,Australia,NSW,25-34,TikTok
+C00910,2024-09-16,Australia,VIC,25-34,Google
+C00911,2025-07-27,USA,Texas,18-24,Instagram
+C00912,2026-07-20,Australia,SA,18-24,Instagram
+C00913,2025-04-27,USA,Other,35-44,Instagram
+C00914,2024-03-17,USA,Florida,55+,Referral
+C00915,2024-05-17,USA,Florida,18-24,Referral
+C00916,2023-05-10,USA,Other,35-44,Google
+C00917,2026-03-01,Australia,SA,35-44,Organic Search
+C00918,2024-08-19,Germany,Berlin,45-54,Google
+C00919,2025-05-11,UK,England,25-34,TikTok
+C00920,2024-08-15,Australia,NSW,25-34,Organic Search
+C00921,2025-09-25,Canada,British Columbia,25-34,Email
+C00922,2023-11-21,USA,California,35-44,Google
+C00923,2025-12-28,Canada,British Columbia,35-44,Organic Search
+C00924,2024-03-23,UK,England,18-24,Instagram
+C00925,2025-03-29,USA,Other,25-34,Referral
+C00926,2026-04-03,Australia,VIC,45-54,Instagram
+C00927,2024-12-09,Australia,QLD,35-44,TikTok
+C00928,2023-09-22,USA,Florida,55+,TikTok
+C00929,2024-09-03,USA,Illinois,35-44,TikTok
+C00930,2026-09-27,Australia,VIC,25-34,Instagram
+C00931,2025-04-11,Australia,QLD,25-34,Email
+C00932,2026-07-25,Canada,Quebec,35-44,Instagram
+C00933,2024-11-04,Germany,Hesse,18-24,TikTok
+C00934,2023-06-06,USA,Illinois,25-34,Instagram
+C00935,2023-09-08,Australia,QLD,35-44,Google
+C00936,2025-05-27,Australia,WA,18-24,Google
+C00937,2024-06-13,Australia,NSW,35-44,Google
+C00938,2023-11-23,Germany,Other,25-34,Instagram
+C00939,2025-08-18,Australia,NSW,55+,Instagram
+C00940,2025-06-13,USA,California,18-24,Google
+C00941,2023-04-07,Australia,VIC,25-34,Organic Search
+C00942,2024-05-27,USA,Texas,35-44,Direct
+C00943,2023-08-04,UK,England,25-34,Instagram
+C00944,2026-03-01,Canada,British Columbia,35-44,Google
+C00945,2026-07-07,Australia,WA,35-44,Instagram
+C00946,2023-05-05,Australia,NSW,18-24,Instagram
+C00947,2026-01-10,Australia,NSW,25-34,TikTok
+C00948,2026-07-30,Germany,North Rhine-Westphalia,25-34,TikTok
+C00949,2023-02-28,Canada,Ontario,25-34,Instagram
+C00950,2023-06-10,USA,Florida,45-54,Instagram
+C00951,2023-10-11,USA,California,45-54,Instagram
+C00952,2023-04-16,UK,England,35-44,Direct
+C00953,2026-02-02,Australia,QLD,35-44,Referral
+C00954,2023-08-16,Germany,Other,25-34,Instagram
+C00955,2023-11-14,USA,Other,45-54,Instagram
+C00956,2025-03-12,Australia,SA,35-44,Direct
+C00957,2025-05-23,USA,Illinois,35-44,Email
+C00958,2024-04-16,Australia,NSW,45-54,Google
+C00959,2025-12-15,Australia,QLD,25-34,Instagram
+C00960,2024-09-16,UK,England,35-44,Instagram
+C00961,2023-01-13,Australia,VIC,18-24,TikTok
+C00962,2025-11-07,USA,Florida,25-34,Google
+C00963,2024-11-24,Australia,WA,25-34,Instagram
+C00964,2025-08-30,Australia,NSW,55+,TikTok
+C00965,2023-04-23,Australia,QLD,45-54,Instagram
+C00966,2023-08-17,Australia,QLD,35-44,Organic Search
+C00967,2023-06-20,UK,England,35-44,Google
+C00968,2023-10-22,Australia,NSW,25-34,Instagram
+C00969,2023-07-08,USA,Texas,55+,TikTok
+C00970,2024-03-01,USA,California,25-34,Google
+C00971,2025-09-03,UK,England,25-34,Referral
+C00972,2026-01-07,Germany,Other,18-24,Google
+C00973,2024-10-19,UK,England,35-44,Instagram
+C00974,2025-07-07,Australia,NSW,35-44,Organic Search
+C00975,2026-04-20,Australia,NSW,25-34,Instagram
+C00976,2024-05-13,Australia,TAS,18-24,Email
+C00977,2025-01-31,USA,Texas,45-54,Google
+C00978,2025-05-15,Australia,NSW,18-24,Google
+C00979,2025-04-05,USA,Other,35-44,Instagram
+C00980,2023-03-12,USA,Other,55+,Google
+C00981,2023-09-05,Australia,VIC,25-34,Direct
+C00982,2023-05-26,UK,England,18-24,Organic Search
+C00983,2026-08-12,Australia,NSW,35-44,Instagram
+C00984,2024-08-04,Australia,NSW,35-44,Instagram
+C00985,2024-04-14,UK,England,25-34,Organic Search
+C00986,2023-07-12,USA,California,55+,Email
+C00987,2025-12-27,UK,England,18-24,Instagram
+C00988,2024-05-08,USA,New York,25-34,Google
+C00989,2023-02-21,Australia,NSW,35-44,Google
+C00990,2025-05-31,Canada,British Columbia,45-54,Direct
+C00991,2023-12-29,UK,England,18-24,Instagram
+C00992,2025-07-05,UK,England,35-44,Instagram
+C00993,2024-04-18,Australia,QLD,25-34,Organic Search
+C00994,2024-06-04,USA,California,25-34,Instagram
+C00995,2026-08-14,Australia,QLD,18-24,Google
+C00996,2024-11-21,Australia,QLD,45-54,Google
+C00997,2026-05-06,Germany,Other,18-24,Google
+C00998,2026-02-25,Australia,VIC,25-34,Google
+C00999,2024-06-15,Germany,North Rhine-Westphalia,25-34,Google
+C01000,2025-04-19,USA,Texas,45-54,Instagram

@@ -1,0 +1,27 @@
+product_id,product_name,category,unit_cost,selling_price,launch_date,product_status
+P001,Radiance Self Tan Mousse,Self Tan,8.07,29.44,2024-11-14,Active
+P002,Bronze Glow Tanning Mist,Self Tan,8.33,28.37,2026-06-10,Active
+P003,Express Tan Foam,Self Tan,7.91,26.3,2026-07-15,Active
+P004,Gradual Glow Lotion,Self Tan,10.84,34.94,2025-08-09,Active
+P005,Ultra Dark Tan Mousse,Self Tan,13.04,37.19,2025-05-04,Active
+P006,Daily Face Tan Serum,Face Tan,11.37,38.17,2026-02-27,Active
+P007,Face Glow Mist,Face Tan,10.44,28.96,2023-09-04,Active
+P008,Bronzing Face Drops,Face Tan,10.48,35.23,2025-02-05,Active
+P009,Hydrating Face Tan Milk,Face Tan,13.14,29.41,2025-09-08,Active
+P010,Daily SPF 50 Face Lotion,Suncare,9.1,21.81,2026-02-21,Active
+P011,Coconut Tanning Oil SPF15,Suncare,14.3,33.92,2025-02-02,Active
+P012,Hydrating Sunscreen SPF50,Suncare,7.16,20.33,2023-05-27,Active
+P013,After Sun Cooling Gel,Suncare,9.6,21.92,2024-07-04,Discontinued
+P014,Vitamin C Glow Serum,Skincare,7.13,22.4,2024-04-17,Active
+P015,Hydrating Face Cream,Skincare,13.75,35.33,2023-09-20,Active
+P016,Gentle Facial Cleanser,Skincare,15.94,44.15,2025-05-30,Active
+P017,Niacinamide Serum,Skincare,9.01,20.98,2025-11-26,Active
+P018,Overnight Repair Mask,Skincare,7.35,24.04,2025-03-26,Active
+P019,Coconut Body Lotion,Body Care,12.19,36.84,2024-09-19,Active
+P020,Exfoliating Body Scrub,Body Care,9.26,21.56,2023-09-11,Active
+P021,Hydrating Body Oil,Body Care,7.74,20.23,2025-07-02,Active
+P022,Body Glow Mist,Body Care,11.68,30.07,2025-08-14,Active
+P023,Self Tan Starter Bundle,Bundles,25.46,85.61,2026-07-24,Active
+P024,Summer Glow Bundle,Bundles,27.25,68.32,2026-05-03,Active
+P025,Face Tan Essentials Bundle,Bundles,21.07,78.42,2024-04-14,Active
+P026,Suncare Essentials Bundle,Bundles,27.65,62.2,2024-07-16,Active
